@@ -3,19 +3,15 @@
 This area will expand over time. At the moment it is piecemeal but will improve.
 
 ## VLC / DVD integration ##
-You will need to download and install [statusjs.xml](http://code.google.com/p/moosong/downloads/detail?name=statusjs.xml&can=2&q=) from the downloads area.
+Recent versions of VLC (2.1+) now provide the information needed for intergation with Liturgia without the statusjs file fix.
 
-This provides JSONP output for VLC via its HTTP interface.
+This allows Liturgia to get DVD clip data from your local running copy of VLC.
 
-This allows moosong to get DVD clip data from your local running copy of VLC.
-
-Drop the attached file into /usr/share/vlc/http/requests or the equivalent before you start VLC.
-
-Turn on the http interface in the preferences.
+Start VLC. Turn on the http interface in the preferences.
 
 Restart vlc at this point to make sure the preference sticks.
 
-Then open the DVD you want to play in VLC and get to where you want to play pause and then hit the "Get Start Position from VLC".
+Then open the DVD you want to play in VLC and get to where you want to play pause and then hit the "Get Start Position from VLC" in the Liturgia DVD clip screen.
 
 If you want to play 1 or more whole chapters select how many.
 

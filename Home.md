@@ -1,6 +1,6 @@
-# MooSong - Online Editing of [OpenSong](http://www.opensong.org/) data files #
+# Liturgia - Online Editing of [OpenSong](http://www.opensong.org/) data files #
 
-The rather marvellous [OpenSong](http://www.opensong.org/) is used in many churches around the world. MooSong is a web based program to allow a church to organise the running order of services as a team. Collaborating from their own homes during the week in order to allow smooth and stress free worship, for worship leaders, AV crew and leadership / clergy.
+The rather marvellous [OpenSong](http://www.opensong.org/) is used in many churches around the world. Liturgia is a web based program to allow a church to organise the running order of services as a team. Collaborating from their own homes during the week in order to allow smooth and stress free worship, for worship leaders, AV crew and leadership / clergy.
 
 ## Current features include ##
   * Drag and drop OpenSong Set editing.
